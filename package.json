@@ -1,0 +1,112 @@
+{
+  "name": "@hothead01th/a11y-widget",
+  "version": "1.0.1",
+  "description": "A framework-agnostic, shadow-DOM accessibility toolbar: text, colour, motion, reading, speech and navigation adaptations with a WCAG 2.2 AA user interface.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "accessibility",
+    "a11y",
+    "wcag",
+    "toolbar",
+    "assistive-technology",
+    "shadow-dom",
+    "dyslexia",
+    "screen-reader"
+  ],
+  "sideEffects": [
+    "./dist/a11y-widget.iife.js",
+    "./dist/auto.js",
+    "./dist/auto.cjs"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./react": {
+      "types": "./dist/types/wrappers/react.d.ts",
+      "import": "./dist/react.js",
+      "require": "./dist/react.cjs"
+    },
+    "./vue": {
+      "types": "./dist/types/wrappers/vue.d.ts",
+      "import": "./dist/vue.js",
+      "require": "./dist/vue.cjs"
+    },
+    "./auto": {
+      "types": "./dist/types/wrappers/auto.d.ts",
+      "import": "./dist/auto.js",
+      "require": "./dist/auto.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md"
+  ],
+  "unpkg": "dist/a11y-widget.iife.js",
+  "jsdelivr": "dist/a11y-widget.iife.js",
+  "scripts": {
+    "dev": "vite",
+    "demo": "npm run build && node scripts/serve.mjs",
+    "build": "npm run typecheck && npm run build:bundle && npm run build:types",
+    "build:bundle": "vite build && vite build -c vite.iife.config.ts && node scripts/copy-assets.mjs",
+    "build:types": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "npm run build && playwright test",
+    "size": "node scripts/size.mjs",
+    "serve": "node scripts/serve.mjs",
+    "prepublishOnly": "npm run build",
+    "evidence": "npm run build && node scripts/evidence-aria.mjs",
+    "site:assets": "node scripts/site-assets.mjs",
+    "site:shots": "node scripts/site-shots.mjs",
+    "site:art": "node scripts/site-art.mjs",
+    "site:audit": "node scripts/site-audit.mjs",
+    "site:build": "node scripts/build-site.mjs",
+    "site:images": "node scripts/site-images.mjs",
+    "site:package": "node scripts/package-platforms.mjs"
+  },
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-dom": ">=17.0.0",
+    "vue": ">=3.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "axe-core": "^4.10.2",
+    "jsdom": "^25.0.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

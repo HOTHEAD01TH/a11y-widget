@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#1c2833"/>
+  <g transform="translate(3.2 3.2) scale(0.8)">
+    <defs>
+      <mask id="fg-page">
+        <rect width="32" height="32" fill="#fff"/>
+        <rect x=".4" y="18.8" width="31.2" height="12.2" rx="6" fill="#000"/>
+      </mask>
+      <mask id="fg-bar">
+        <rect x="2.2" y="20.4" width="27.6" height="8.9" rx="3.7" fill="#fff"/>
+        <rect x="6.6" y="24" width="6.4" height="1.7" rx=".85" fill="#000"/>
+        <circle cx="24.2" cy="24.9" r="2.5" fill="#000"/>
+      </mask>
+    </defs>
+    <rect x="5.6" y="2.6" width="15.4" height="26.8" rx="3.4" stroke="#FBF9F3" stroke-width="2.5" fill="none" mask="url(#fg-page)"/>
+    <rect x="9.4" y="8.4" width="8.6" height="1.5" rx=".75" fill="#FBF9F3"/>
+    <rect x="9.4" y="12" width="6" height="1.5" rx=".75" fill="#FBF9F3"/>
+    <rect x="9.4" y="15.6" width="7.4" height="1.5" rx=".75" fill="#FBF9F3"/>
+    <rect x="2.2" y="20.4" width="27.6" height="8.9" rx="3.7" fill="#0b57c2" mask="url(#fg-bar)"/>
+  </g>
+</svg>

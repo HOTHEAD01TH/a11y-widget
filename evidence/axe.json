@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-26",
+  "url": "/demo/clean.html",
+  "engines": [
+    {
+      "browser": "chromium",
+      "date": "2026-11-26",
+      "firstFocus": "h2#a11y-widget-title",
+      "axeViolations": []
+    },
+    {
+      "browser": "firefox",
+      "date": "2026-11-26",
+      "firstFocus": "h2#a11y-widget-title",
+      "axeViolations": []
+    },
+    {
+      "browser": "webkit",
+      "date": "2026-11-26",
+      "firstFocus": "h2#a11y-widget-title",
+      "axeViolations": []
+    }
+  ]
+}

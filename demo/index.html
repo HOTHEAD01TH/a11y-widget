@@ -1,0 +1,151 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Northwind Bakery — a deliberately imperfect demo page</title>
+    <meta name="description" content="Demo page for a11y-widget, intentionally full of accessibility problems." />
+    <link rel="stylesheet" href="./demo.css" />
+    <script src="../dist/a11y-widget.iife.js" defer data-position="bottom-right" data-lang="auto" data-statement-url="#statement" data-feedback-url="mailto:access@example.com"></script>
+  </head>
+  <body>
+    <a class="tiny-link" href="#main">tiny skip link</a>
+
+    <header class="site-header">
+      <a class="brand" href="#">Northwind Bakery</a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#story">Our story</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+      </nav>
+      <button class="icon-button" aria-label="Search"><span aria-hidden="true">🔍</span></button>
+    </header>
+
+    <div class="layout">
+      <main id="main">
+        <span class="crumb">Home / Bakery / Sourdough</span>
+        <h1>Sourdough, slowly</h1>
+        <p class="lede">
+          We bake three times a day in a small shop on the corner of Alder Street. Our starter is older
+          than the shop itself.
+        </p>
+        <div class="hero">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='300'%3E%3Crect width='640' height='300' fill='%23d8b06a'/%3E%3Ccircle cx='320' cy='150' r='95' fill='%23a9793a'/%3E%3C/svg%3E" alt="A round sourdough loaf on a wooden board" width="640" height="300" />
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='300'%3E%3Crect width='640' height='300' fill='%23e7d3ad'/%3E%3C/svg%3E" width="640" height="300" />
+        </div>
+
+        <p class="low-contrast">This paragraph is deliberately low contrast (#999 on #fff).</p>
+
+        <h3>What we bake</h3>
+        <p>
+          Country loaf, seeded rye, olive fougasse and a Friday-only walnut and fig. Everything is
+          naturally leavened. We mill a portion of our flour in the back room, which makes the crumb a
+          little more open and the crust a little darker.
+        </p>
+        <p>
+          Because a page like this tends to grow, here is a long list of details: the bakery opens at
+          seven, the first bake lands at eight, and the last bake is pulled at three. We close when we
+          sell out — which, on a good Saturday, is before noon.
+        </p>
+
+        <div class="carousel" aria-label="Promotions">
+          <div class="slide">Saturday: free coffee with every loaf</div>
+        </div>
+
+        <div class="tile-row">
+          <div class="tile" onclick="window.demoTileClicks = (window.demoTileClicks || 0) + 1">
+            Clickable div (not keyboard operable)
+          </div>
+          <button class="btn-emoji">🛒</button>
+          <input type="text" placeholder="Search the bakery" />
+        </div>
+
+        <section id="story">
+          <h3>Our story</h3>
+          <p>
+            Twelve years ago we started with a borrowed oven and a very patient neighbour. The first
+            loaves were flat. The next ones were better. We still use the same fold, the same rest, and
+            the same stubborn insistence on waiting.
+          </p>
+          <h4>Opening hours</h4>
+          <table>
+            <caption>Opening hours by day</caption>
+            <thead>
+              <tr><th scope="col">Day</th><th scope="col">Open</th><th scope="col">Close</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Tuesday – Friday</th><td>07:00</td><td>15:00</td></tr>
+              <tr><th scope="row">Saturday</th><td>08:00</td><td>13:00</td></tr>
+              <tr><th scope="row">Sunday &amp; Monday</th><td colspan="2">Closed</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="menu">
+          <h2>This week's menu</h2>
+          <ul>
+            <li><a href="#menu">Country loaf — £4.50</a></li>
+            <li><a href="#menu">Seeded rye — £5.00</a></li>
+            <li><a href="#menu">Olive fougasse — £3.20</a></li>
+          </ul>
+          <form class="newsletter" action="#" method="post">
+            <p class="tiny">Join our newsletter (we will not spam you, promise).</p>
+            <input type="email" placeholder="Email address" name="email" />
+            <button>Subscribe</button>
+          </form>
+          <p class="tiny">This text is 11px. The label above has no <code>for</code> attribute.</p>
+        </section>
+
+        <section id="visit">
+          <h2>Visit</h2>
+          <p>14 Alder Street, Northwind. Step-free entrance, but the toilet is upstairs.</p>
+          <p class="pulse">This banner pulses forever with a CSS animation.</p>
+        </section>
+
+        <section id="statement">
+          <h2>Accessibility statement</h2>
+          <p>
+            The demo page is intentionally inaccessible. This paragraph exists so the widget's
+            statement link has somewhere to land.
+          </p>
+        </section>
+      </main>
+
+      <aside class="sidebar">
+        <h3>Also on the shelf</h3>
+        <ul>
+          <li><a href="#">Jam (limited)</a></li>
+          <li><a href="#">Flour, 1kg</a></li>
+          <li><a href="#">Gift card</a></li>
+        </ul>
+        <div class="promo">Promo box that "interrupts" the reading flow.</div>
+      </aside>
+    </div>
+
+    <footer class="site-footer">
+      <p>© Northwind Bakery. This page is a test fixture, not a real shop.</p>
+      <p class="tiny">Built to fail WCAG on purpose, so every widget option does something visible.</p>
+    </footer>
+
+    <div class="demo-note" role="note">
+      <strong>Demo page.</strong> Try the floating button, or press <kbd>Alt</kbd> + <kbd>A</kbd>.
+      Automatic fixes name a field from its placeholder and make the clickable box keyboard
+      operable. They do not guess the page language. Undo them with “Undo automatic fixes”.
+      Read the <a href="#statement">accessibility statement</a>.
+    </div>
+
+    <script>
+      // Tiny helpers for manual testing from the console.
+      window.demoState = () => (window.a11yWidget ? window.a11yWidget.getState() : null);
+      window.demoFix = () => window.a11yWidget && window.a11yWidget.set('nav.autoFix', true);
+      document.addEventListener('keydown', (event) => {
+        if (event.key === '/' && event.target === document.body) {
+          event.preventDefault();
+          document.querySelector('input[name="email"]')?.focus();
+        }
+      });
+    </script>
+  </body>
+</html>

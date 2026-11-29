@@ -1,0 +1,21 @@
+{% comment %}
+  a11y-widget manual snippet (fallback when a theme app extension is not used).
+
+  1. Upload a11y-widget.iife.js and fonts/atkinson-hyperlegible.woff2 to the
+     theme's assets folder.
+  2. Paste this before </body> in theme.liquid, or into a Custom Liquid section.
+  3. Shopify checkout does not render theme Liquid. The widget will not appear
+     there on non-Plus stores. Do not promise checkout coverage.
+{% endcomment %}
+
+<script>
+  window.a11yWidgetOptions = {
+    position: 'bottom-right',
+    lang: 'auto',
+    primary: '#08613f',
+    fontUrls: {
+      readable: "{{ 'atkinson-hyperlegible.woff2' | asset_url }}"
+    }
+  };
+</script>
+<script src="{{ 'a11y-widget.iife.js' | asset_url }}" defer></script>

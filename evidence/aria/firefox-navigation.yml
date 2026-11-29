@@ -1,0 +1,40 @@
+# firefox accessibility-tree snapshot
+# url: http://localhost:4399/demo/clean.html
+# generated: 2026-11-26
+# command: npm run evidence
+# note: this is browser-exposed semantics, not screen-reader speech
+
+- tabpanel "Navigation":
+  - heading "Navigation & fixes" [level=3]
+  - text: Stronger focus outline
+  - switch "Stronger focus outline"
+  - text: Add skip link
+  - switch "Add skip link"
+  - text: Outline landmarks
+  - switch "Outline landmarks"
+  - text: Best-effort automatic fixes
+  - switch "Best-effort automatic fixes"
+  - paragraph: Adds missing language and accessible names. It never replaces author markup and cannot make a page conformant.
+  - button "Undo automatic fixes"
+  - text: Search headings, links and fields
+  - searchbox "Search headings, links and fields"
+  - status: 5 items
+  - heading "Headings (1)" [level=4]
+  - list:
+    - listitem:
+      - button "h1 Clean test page"
+  - heading "Landmarks (2)" [level=4]
+  - list:
+    - listitem:
+      - button "main main"
+    - listitem:
+      - button "footer footer"
+  - heading "Links (1)" [level=4]
+  - list:
+    - listitem:
+      - button "a An underlined-enough link to somewhere"
+  - heading "Form fields (1)" [level=4]
+  - list:
+    - listitem:
+      - button "input name"
+  - button "Apply"

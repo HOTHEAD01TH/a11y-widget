@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clean page — widget axe baseline</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 6rem; color: #14161a; background: #fff; line-height: 1.6; }
+      a { color: #0b4fd8; }
+      label { display: block; font-weight: 600; margin-bottom: .25rem; }
+      input { min-height: 44px; padding: .4rem .6rem; border: 1px solid #767676; border-radius: 6px; }
+      button { min-height: 44px; padding: .4rem .9rem; }
+    </style>
+    <script src="../dist/a11y-widget.iife.js" defer data-lang="en"></script>
+  </head>
+  <body>
+    <header><h1>Clean test page</h1></header>
+    <main>
+      <p>This page is deliberately conformant so the widget itself can be checked with axe without noise from the demo page.</p>
+      <p><a href="#main">An underlined-enough link to somewhere</a></p>
+      <form>
+        <label for="name">Your name</label>
+        <input id="name" name="name" autocomplete="name" />
+        <button type="submit">Send</button>
+      </form>
+    </main>
+    <footer><p>Footer text.</p></footer>
+  </body>
+</html>

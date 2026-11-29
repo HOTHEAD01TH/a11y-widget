@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      @font-face {
+        font-family: "Schibsted Grotesk";
+        src: url("assets/fonts/schibsted-grotesk-400-latin.woff2") format("woff2");
+        font-weight: 400;
+        font-display: block;
+      }
+      @font-face {
+        font-family: "Schibsted Grotesk";
+        src: url("assets/fonts/schibsted-grotesk-600-latin.woff2") format("woff2");
+        font-weight: 600;
+        font-display: block;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        width: 1200px;
+        height: 630px;
+        background: #f7f4ec;
+        color: #1c2833;
+        font-family: "Schibsted Grotesk", system-ui, sans-serif;
+        padding: 50px 64px;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        overflow: hidden;
+      }
+      .glow {
+        position: absolute;
+        width: 760px;
+        height: 760px;
+        border-radius: 50%;
+        right: -240px;
+        top: -300px;
+        background: radial-gradient(circle, rgba(255, 229, 106, 0.55), transparent 66%);
+      }
+      .top { display: flex; align-items: center; gap: 12px; position: relative; }
+      .top svg { width: 38px; height: 38px; color: #0b57c2; }
+      .word { font-size: 23px; letter-spacing: -0.03em; font-weight: 800; }
+      .word i { font-style: normal; font-weight: 500; color: #46564f; }
+      .eyebrow {
+        position: relative;
+        margin-top: 42px;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+        color: #0a4a9a;
+      }
+      h1 {
+        position: relative;
+        margin: 18px 0 0;
+        font-family: "Schibsted Grotesk", system-ui, sans-serif;
+        font-size: 72px;
+        line-height: 1.12;
+        letter-spacing: -0.02em;
+        font-weight: 600;
+        max-width: 13ch;
+      }
+      h1 em { font-style: normal; color: #1c2833; background: #ffe56a; padding: 0 0.08em; }
+      .panel {
+        position: absolute;
+        right: 64px;
+        bottom: -40px;
+        width: 300px;
+        border: 1px solid #d9e3da;
+        border-radius: 20px;
+        box-shadow: 0 40px 80px -40px rgba(11, 27, 22, 0.45);
+      }
+      .foot {
+        position: relative;
+        margin-top: auto;
+        display: flex;
+        align-items: flex-end;
+        gap: 32px;
+        max-width: 680px;
+      }
+      .foot p { margin: 0; font-size: 16px; line-height: 1.55; color: #31403a; max-width: 44ch; }
+      .meta {
+        font-size: 11px;
+        letter-spacing: 0.06em;
+        color: #46564f;
+        line-height: 1.9;
+        font-weight: 800;
+        text-transform: uppercase;
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="glow"></div>
+    <div class="top">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+        <rect x="5.6" y="2.6" width="15.4" height="26.8" rx="3.4" stroke="currentColor" stroke-width="2.5" />
+        <rect x="9.4" y="8.4" width="8.6" height="1.5" rx=".75" fill="currentColor"/>
+        <rect x="9.4" y="12" width="6" height="1.5" rx=".75" fill="currentColor"/>
+        <rect x="9.4" y="15.6" width="7.4" height="1.5" rx=".75" fill="currentColor"/>
+        <rect x="2.2" y="20.4" width="27.6" height="8.9" rx="3.7" fill="currentColor"/>
+        <rect x="6.6" y="24" width="6.4" height="1.7" rx=".85" fill="#fbfaf6"/>
+        <circle cx="24.2" cy="24.9" r="2.5" fill="#fbfaf6"/>
+      </svg>
+      <div class="word">a11y <i>widget</i></div>
+    </div>
+    <div class="eyebrow">Open source · MIT · 30 languages</div>
+    <h1>Accessibility controls for <em>any site.</em></h1>
+    <img class="panel" src="assets/panel-colour@2x.png" alt="" />
+    <div class="foot">
+      <p>Eight groups of controls. Thirty languages. The widget interface meets WCAG 2.2 AA.</p>
+      <div class="meta">45.0 kB gz<br />0 axe A/AA<br />84 tests</div>
+    </div>
+  </body>
+</html>

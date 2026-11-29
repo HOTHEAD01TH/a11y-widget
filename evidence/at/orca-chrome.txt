@@ -1,0 +1,44 @@
+Orca 46.1 + Google Chrome 157 — Linux — 2026-11-29
+
+Host: Linux, Xvfb, AT-SPI. Orca started with --debug-file. Chrome launched with
+--force-renderer-accessibility on http://127.0.0.1:4321/demo/clean.html.
+Speech system: speechdispatcherfactory. Speech Dispatcher answered get_rate /
+get_pitch / get_volume (SD rate 2, pitch 10, volume 100, language en-us) and
+Orca then called speak(). There is no speaker on this host, so a person did
+not hear the audio. The lines below are the utterances Orca sent.
+
+NVDA, JAWS, VoiceOver and TalkBack were not run. They do not run on this Linux host.
+
+Journey: Alt+A opens the panel, Tab through the first controls, Space on Bold text, Escape.
+
+Spoken (key echo such as "tab" and "space" omitted):
+
+- Accessibility dialog
+- banner
+- Accessibility heading level 2.
+- Switch to dark theme toggle button not pressed.
+- Close accessibility options push button.
+- Vision page tab.
+- Decrease: Text size push button.
+- Increase: Text size push button.
+- Text size horizontal slider 100%
+- 100%
+- Decrease: Line height push button.
+- Increase: Line height push button.
+- Line height horizontal slider 100%
+- Increase: Letter spacing push button.
+- Letter spacing horizontal slider 0em.
+- Increase: Word spacing push button.
+- Word spacing horizontal slider 0em.
+- Text alignment combo box.
+- Unchanged.
+- opens menu
+- Readable font switch off.
+- Dyslexia-friendly font switch off.
+- Bold text switch off.
+- on
+- Bold text enabled
+- collapsed
+
+"Bold text enabled" is the widget live region after the switch turned on.
+"collapsed" is the trigger after Escape closed the dialog.

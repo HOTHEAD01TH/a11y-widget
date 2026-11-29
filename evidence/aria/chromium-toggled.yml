@@ -1,0 +1,79 @@
+# chromium accessibility-tree snapshot
+# url: http://localhost:4399/demo/clean.html
+# generated: 2026-11-26
+# command: npm run evidence
+# note: this is browser-exposed semantics, not screen-reader speech
+
+- dialog "Accessibility":
+  - banner:
+    - heading "Accessibility" [level=2]
+    - paragraph: Adapt this website to your needs
+    - button "Close accessibility options": ×
+  - tablist "Accessibility":
+    - tab "Vision" [selected]
+    - tab "Colour"
+    - tab "Motion"
+    - tab "Motor"
+    - tab "Navigation"
+    - tab "Speech"
+    - tab "Reading"
+    - tab "Profiles"
+    - tab "Settings"
+  - tabpanel "Vision":
+    - heading "Text" [level=3]
+    - text: Text size
+    - 'button "Decrease: Text size"': −
+    - 'button "Increase: Text size"': +
+    - status: 100%
+    - slider "Text size": "100"
+    - text: Line height
+    - 'button "Decrease: Line height"': −
+    - 'button "Increase: Line height"': +
+    - status: 100%
+    - slider "Line height": "100"
+    - text: Letter spacing
+    - 'button "Decrease: Letter spacing"': −
+    - 'button "Increase: Letter spacing"': +
+    - status: 0em
+    - slider "Letter spacing": "0"
+    - text: Word spacing
+    - 'button "Decrease: Word spacing"': −
+    - 'button "Increase: Word spacing"': +
+    - status: 0em
+    - slider "Word spacing": "0"
+    - text: Text alignment
+    - combobox "Text alignment":
+      - option "Unchanged" [selected]
+      - option "Left"
+      - option "Centre"
+      - option "Right"
+      - option "Justified"
+    - text: Readable font
+    - switch "Readable font"
+    - text: Dyslexia-friendly font
+    - switch "Dyslexia-friendly font"
+    - paragraph: Uses a locally installed open font when available.
+    - text: Bold text
+    - switch "Bold text" [checked]
+    - text: Underline links
+    - switch "Underline links"
+    - text: Highlight links
+    - switch "Highlight links"
+    - text: Highlight headings
+    - switch "Highlight headings"
+    - text: Highlight focused element
+    - switch "Highlight focused element"
+    - text: Text magnifier
+    - switch "Text magnifier"
+    - paragraph: Shows enlarged text near the pointer on hover and focus.
+    - heading "Zoom & layout" [level=3]
+    - text: Page zoom
+    - 'button "Decrease: Page zoom"': −
+    - 'button "Increase: Page zoom"': +
+    - status: 100%
+    - slider "Page zoom": "100"
+    - text: Single-column layout
+    - switch "Single-column layout"
+    - text: Text-only view
+    - switch "Text-only view"
+  - contentinfo: a11y-widget 1.0.0 Privacy

@@ -1,0 +1,15 @@
+Lighthouse 13.6.0, mobile emulation, headless Chromium 1255
+Served from http://localhost:4321/site/ on 2026-11-27
+
+page            performance  accessibility  best-practices  SEO
+home            100          100            100             100
+install         100          100            100             100
+compatibility   100          100            100             100
+limitations     100          100            100             100
+conformance      99          100            100             100
+changelog       100          100            100             100
+
+Conformance performance 99 is a single diagnostic deduction (unused CSS/JS in a long
+document) with LCP 1.1 s and CLS 0. All four categories are above 95 on every page.
+
+Raw reports: evidence/lighthouse/*.json
