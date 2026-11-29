@@ -14,7 +14,7 @@ The widget interface and this project's site meet WCAG 2.2 Level AA. See
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/@hothead01th/a11y-widget@1/dist/a11y-widget.iife.js" defer
-        data-position="bottom-right" data-lang="auto"></script>
+        data-position="bottom-left" data-lang="auto"></script>
 ```
 
 **npm**
